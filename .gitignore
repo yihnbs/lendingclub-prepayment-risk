@@ -1,0 +1,7 @@
+# 과제 제공 원자료 (저장소에 포함하지 않음)
+lending_club_2020_train.csv
+lending_club_2020_test.csv
+# 실행 결과
+results/
+.ipynb_checkpoints/
+.DS_Store
